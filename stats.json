@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2026-11-28T23:45:04Z",
- "height": 3671355,
- "difficulty": 14362909,
- "hashrate_khs": 120,
+ "updated": "2026-11-29T00:00:42Z",
+ "height": 3671359,
+ "difficulty": 14620254,
+ "hashrate_khs": 122,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 143,
@@ -76,6 +76,6 @@
   "date": "2026-11-20T18:27:59Z",
   "repo": "amethyst-web-wallet",
   "url": "https://github.com/bytecoinBCN-community/amethyst-web-wallet/commit/8d206eca462b1c5d2397d84b7b3ca8a55f370251",
-  "at": "2026-11-28T22:45:58Z"
+  "at": "2026-11-29T00:00:46Z"
  }
 }
