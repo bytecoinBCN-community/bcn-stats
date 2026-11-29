@@ -1,73 +1,73 @@
 {
  "schema": 1,
- "updated": "2026-11-29T01:00:12Z",
- "height": 3671363,
- "difficulty": 14882973,
- "hashrate_khs": 124,
+ "updated": "2026-11-29T01:15:50Z",
+ "height": 3671365,
+ "difficulty": 14766949,
+ "hashrate_khs": 123,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 143,
   "window": 720,
   "percent": 19.9,
-  "at": "2026-11-29T00:05:11Z"
+  "at": "2026-11-29T01:05:28Z"
  },
  "nodes": {
-  "probed": 769,
-  "at": "2026-11-28T19:01:58Z",
+  "probed": 772,
+  "at": "2026-11-29T01:16:54Z",
   "full": [
    {
     "address": "135.181.141.137:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "Finland, Helsinki"
    },
    {
     "address": "149.28.44.51:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "Canada, Montreal"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "Singapore"
    },
    {
     "address": "68.168.222.220:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "USA, New Jersey"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3671288,
+    "height": 3671365,
     "location": "Poland"
    }
   ]
@@ -76,6 +76,6 @@
   "date": "2026-11-20T18:27:59Z",
   "repo": "amethyst-web-wallet",
   "url": "https://github.com/bytecoinBCN-community/amethyst-web-wallet/commit/8d206eca462b1c5d2397d84b7b3ca8a55f370251",
-  "at": "2026-11-29T00:00:46Z"
+  "at": "2026-11-29T01:15:53Z"
  }
 }
