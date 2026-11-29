@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-29T00:00:42Z",
+ "updated": "2026-11-29T00:15:52Z",
  "height": 3671359,
  "difficulty": 14620254,
  "hashrate_khs": 122,
@@ -9,7 +9,7 @@
   "blocks": 143,
   "window": 720,
   "percent": 19.9,
-  "at": "2026-11-28T23:05:53Z"
+  "at": "2026-11-29T00:05:11Z"
  },
  "nodes": {
   "probed": 769,
