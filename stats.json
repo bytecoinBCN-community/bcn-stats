@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-11-30T05:30:22Z",
- "height": 3671946,
- "difficulty": 6367623,
+ "updated": "2026-11-30T05:45:04Z",
+ "height": 3671954,
+ "difficulty": 6313764,
  "hashrate_khs": 53,
  "supply_percent": 99.9999,
  "our_share": {
@@ -12,57 +12,57 @@
   "at": "2026-11-30T05:05:28Z"
  },
  "nodes": {
-  "probed": 767,
-  "at": "2026-11-29T23:32:06Z",
+  "probed": 768,
+  "at": "2026-11-30T05:46:14Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "Canada, Montreal"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "Singapore"
    },
    {
     "address": "68.168.222.220:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "USA, New Jersey"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3671782,
+    "height": 3671954,
     "location": "Poland"
    }
   ]
