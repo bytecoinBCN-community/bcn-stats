@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-05T21:15:43Z",
- "height": 3675947,
- "difficulty": 6362375,
+ "updated": "2026-12-05T21:20:11Z",
+ "height": 3675949,
+ "difficulty": 6357310,
  "hashrate_khs": 53,
  "supply_percent": 99.9999,
  "our_share": {
@@ -12,65 +12,65 @@
   "at": "2026-12-05T21:06:02Z"
  },
  "nodes": {
-  "probed": 768,
-  "at": "2026-12-05T17:01:46Z",
+  "probed": 771,
+  "at": "2026-12-05T21:21:19Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "Canada, Montreal"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "Singapore"
    },
    {
     "address": "68.168.222.220:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "USA, New Jersey"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3675856,
+    "height": 3675949,
     "location": "Poland"
    }
   ]
  },
  "last_commit": {
-  "date": "2026-12-03T09:54:52Z",
-  "repo": "bcn-p2p",
-  "url": "https://github.com/bytecoinBCN-community/bcn-p2p/commit/6b11a96eea9ce72761463f3880738f26288c6bab",
-  "at": "2026-12-05T21:01:09Z"
+  "date": "2026-12-05T21:15:11Z",
+  "repo": "bcn-pay",
+  "url": "https://github.com/bytecoinBCN-community/bcn-pay/commit/fd193f5256dd3d0851585c45cd990d3ef4fdef39",
+  "at": "2026-12-05T21:20:15Z"
  }
 }
