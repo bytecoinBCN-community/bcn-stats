@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-07T23:15:22Z",
- "height": 3677496,
- "difficulty": 6878082,
+ "updated": "2026-12-07T23:30:42Z",
+ "height": 3677502,
+ "difficulty": 6882947,
  "hashrate_khs": 57,
  "supply_percent": 99.9999,
  "our_share": {
@@ -68,16 +68,16 @@
   ]
  },
  "last_commit": {
-  "date": "2026-12-07T22:03:52Z",
-  "repo": "bcn-pay",
-  "url": "https://github.com/bytecoinBCN-community/bcn-pay/commit/3e11050485679863a5cd81ecbd7b594acfa06880",
-  "at": "2026-12-07T22:16:02Z"
+  "date": "2026-12-07T23:02:39Z",
+  "repo": "bcn-wallet",
+  "url": "https://github.com/bytecoinBCN-community/bcn-wallet/commit/9b64af2e8b0a302a0bc8962d38e723f2326aa69a",
+  "at": "2026-12-07T23:30:47Z"
  },
  "chain_size_bytes": 41747718144,
  "price": {
   "usd": 3.28e-05,
   "source": "CoinGecko",
-  "at": "2026-12-07T22:15:57Z",
+  "at": "2026-12-07T23:30:42Z",
   "market_cap_usd": 6038132.92,
   "volume_24h_usd": 1.67,
   "quoted": "2026-12-06T11:04:04Z"
