@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Collects public Bytecoin network figures into stats.json and publishes them with git.
 
-Chain figures are refreshed on every run, the X3 block share and the latest code commit hourly,
+Chain figures are refreshed on every run, the X3 block share, the latest code commit and the price hourly,
 the node scan every 6 hours.
 Nothing is published while the node is behind or has no peers, so the page shows stale data as stale.
 """
@@ -42,6 +42,12 @@ EXCLUDE = set(filter(None, os.environ.get("BCN_STATS_EXCLUDE", "").split(",")))
 # the local bcn-stratum journal.
 SHARE_FILE = os.environ.get("BCN_SHARE_FILE", "")
 SHARE_MAX_AGE = 3 * 3600
+# Size of the node's database, measured on this host by bcn-chain-size (the node's RPC does not report it).
+CHAIN_FILE = os.environ.get("BCN_CHAIN_FILE", "/var/www/bcn-explorer/chain.json")
+CHAIN_MAX_AGE = 6 * 3600
+PRICE_EVERY = 3600
+PRICE_URL = ("https://api.coingecko.com/api/v3/simple/price?ids=bytecoin&vs_currencies=usd"
+             "&include_market_cap=true&include_24hr_vol=true&include_24hr_change=true&include_last_updated_at=true")
 
 LOCATIONS = {
     "45.77.142.241": "Germany, Frankfurt",
@@ -118,6 +124,47 @@ def last_commit():
         raise RuntimeError("no commit could be read")
     best["at"] = now()
     return best
+
+
+def chain_size():
+    """Bytes of the node's blockchain database, or None when the measurement is missing or old."""
+    try:
+        with open(CHAIN_FILE) as f:
+            c = json.load(f)
+        size, stamp = c["node_db_bytes"], c["updated"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    if type(size) is not int or size <= 0 or type(stamp) is not int or time.time() - stamp > CHAIN_MAX_AGE:
+        return None
+    return size
+
+
+def price():
+    """BCN price in US dollars from the public CoinGecko API. "quoted" is when CoinGecko last saw a trade price."""
+    req = urllib.request.Request(PRICE_URL, headers={"Accept": "application/json", "User-Agent": "bcn-stats"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            c = json.load(r)["bytecoin"]
+    except (OSError, ValueError, KeyError, TypeError) as ex:
+        raise RuntimeError("price not read: %s" % ex)
+
+    def number(key, low=0.0):
+        v = c.get(key) if isinstance(c, dict) else None
+        return v if type(v) in (int, float) and v == v and low <= v < 1e15 else None
+
+    usd = number("usd")
+    if not usd:
+        raise RuntimeError("no price in the answer")
+    out = {"usd": usd, "source": "CoinGecko", "at": now()}
+    for name, key, low in (("market_cap_usd", "usd_market_cap", 0.0), ("volume_24h_usd", "usd_24h_vol", 0.0),
+                           ("change_24h_percent", "usd_24h_change", -100.0)):
+        v = number(key, low)
+        if v is not None:
+            out[name] = round(v, 2)
+    quoted = number("last_updated_at")
+    if quoted and quoted <= time.time() + 600:
+        out["quoted"] = datetime.fromtimestamp(int(quoted), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return out
 
 
 def valid_share(s):
@@ -228,6 +275,16 @@ def main():
         "nodes": prev.get("nodes"),
         "last_commit": prev.get("last_commit"),
     }
+    size = chain_size()
+    if size:
+        stats["chain_size_bytes"] = size
+    if prev.get("price"):
+        stats["price"] = prev["price"]
+    if args.force or age((prev.get("price") or {}).get("at")) >= PRICE_EVERY:
+        try:
+            stats["price"] = price()
+        except RuntimeError as ex:
+            print("price not refreshed, keeping the previous one: %s" % ex, file=sys.stderr)
     if args.force or age((prev.get("last_commit") or {}).get("at")) >= COMMIT_EVERY:
         try:
             stats["last_commit"] = last_commit()
