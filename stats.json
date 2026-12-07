@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-07T10:30:04Z",
- "height": 3677128,
- "difficulty": 6803972,
+ "updated": "2026-12-07T10:45:32Z",
+ "height": 3677133,
+ "difficulty": 6847499,
  "hashrate_khs": 57,
  "supply_percent": 99.9999,
  "our_share": {
@@ -12,57 +12,57 @@
   "at": "2026-12-07T10:05:20Z"
  },
  "nodes": {
-  "probed": 773,
-  "at": "2026-12-07T04:31:52Z",
+  "probed": 776,
+  "at": "2026-12-07T10:46:44Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "Canada, Montreal"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "Singapore"
    },
    {
     "address": "68.168.222.220:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "USA, New Jersey"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3676936,
+    "height": 3677133,
     "location": "Poland"
    }
   ]
@@ -71,6 +71,6 @@
   "date": "2026-12-05T21:15:11Z",
   "repo": "bcn-pay",
   "url": "https://github.com/bytecoinBCN-community/bcn-pay/commit/fd193f5256dd3d0851585c45cd990d3ef4fdef39",
-  "at": "2026-12-07T09:30:09Z"
+  "at": "2026-12-07T10:45:37Z"
  }
 }
