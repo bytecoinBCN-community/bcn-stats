@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-10T19:45:57Z",
- "height": 3679523,
- "difficulty": 6735530,
+ "updated": "2026-12-10T20:00:57Z",
+ "height": 3679529,
+ "difficulty": 6747369,
  "hashrate_khs": 56,
  "supply_percent": 99.9999,
  "our_share": {
@@ -12,52 +12,52 @@
   "at": "2026-12-10T14:05:43Z"
  },
  "nodes": {
-  "probed": 626,
-  "at": "2026-12-10T13:46:40Z",
+  "probed": 775,
+  "at": "2026-12-10T20:02:08Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "Canada, Montreal"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "Singapore"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3679377,
+    "height": 3679529,
     "location": "Poland"
    }
   ]
@@ -70,11 +70,11 @@
  },
  "chain_size_bytes": 41747718144,
  "price": {
-  "usd": 2.699e-05,
+  "usd": 2.698e-05,
   "source": "CoinGecko",
-  "at": "2026-12-10T19:00:56Z",
-  "market_cap_usd": 4967108.03,
-  "volume_24h_usd": 1.2,
-  "quoted": "2026-12-08T07:34:25Z"
+  "at": "2026-12-10T20:01:01Z",
+  "market_cap_usd": 4966727.87,
+  "volume_24h_usd": 3.1,
+  "quoted": "2026-12-10T20:00:55Z"
  }
 }
