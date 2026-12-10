@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "updated": "2026-12-10T04:00:04Z",
- "height": 3679068,
- "difficulty": 6782898,
- "hashrate_khs": 57,
+ "updated": "2026-12-10T04:15:42Z",
+ "height": 3679081,
+ "difficulty": 6770123,
+ "hashrate_khs": 56,
  "supply_percent": 99.9999,
  "our_share": {
-  "blocks": 147,
+  "blocks": 155,
   "window": 720,
-  "percent": 20.4,
-  "at": "2026-12-10T03:05:33Z"
+  "percent": 21.5,
+  "at": "2026-12-10T04:05:43Z"
  },
  "nodes": {
   "probed": 624,
@@ -66,7 +66,7 @@
   "date": "2026-12-09T04:12:23Z",
   "repo": "bcn-p2p",
   "url": "https://github.com/bytecoinBCN-community/bcn-p2p/commit/c0e38f9ad23a4767229c77d64422cd04fb2915b0",
-  "at": "2026-12-10T03:00:44Z"
+  "at": "2026-12-10T04:15:46Z"
  },
  "chain_size_bytes": 41747718144,
  "price": {
