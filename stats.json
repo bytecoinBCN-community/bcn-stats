@@ -1,63 +1,63 @@
 {
  "schema": 1,
- "updated": "2026-12-10T01:00:28Z",
- "height": 3678984,
- "difficulty": 6681416,
+ "updated": "2026-12-10T01:15:39Z",
+ "height": 3678994,
+ "difficulty": 6730376,
  "hashrate_khs": 56,
  "supply_percent": 99.9999,
  "our_share": {
-  "blocks": 123,
+  "blocks": 130,
   "window": 720,
-  "percent": 17.1,
-  "at": "2026-12-10T00:05:33Z"
+  "percent": 18.1,
+  "at": "2026-12-10T01:05:54Z"
  },
  "nodes": {
-  "probed": 775,
-  "at": "2026-12-09T19:01:23Z",
+  "probed": 624,
+  "at": "2026-12-10T01:16:34Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "Canada, Montreal"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "Singapore"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3678787,
+    "height": 3678994,
     "location": "Poland"
    }
   ]
@@ -72,7 +72,7 @@
  "price": {
   "usd": 2.699e-05,
   "source": "CoinGecko",
-  "at": "2026-12-10T00:15:11Z",
+  "at": "2026-12-10T01:15:39Z",
   "market_cap_usd": 4967108.03,
   "volume_24h_usd": 1.2,
   "quoted": "2026-12-08T07:34:25Z"
