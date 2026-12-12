@@ -61,8 +61,10 @@ LOCATIONS = {
     "64.31.61.150": "USA, Los Angeles",
     "68.168.222.220": "USA, New Jersey",
     "66.42.62.115": "Singapore",
+    "216.238.74.140": "Mexico, Mexico City",  # listens on 38280, not 8080
 }
-SEEDS = [ip + ":8080" for ip in LOCATIONS] + ["108.61.174.232:8080", "207.246.127.160:8080", "51.83.67.8:8080"]
+SEEDS = [ip + ":8080" for ip in LOCATIONS if ip != "216.238.74.140"] + [
+    "216.238.74.140:38280", "108.61.174.232:8080", "207.246.127.160:8080", "51.83.67.8:8080"]
 
 
 def rpc(method, params=None):
