@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-12T09:15:39Z",
- "height": 3680602,
- "difficulty": 5998724,
+ "updated": "2026-12-12T09:22:51Z",
+ "height": 3680607,
+ "difficulty": 6025095,
  "hashrate_khs": 50,
  "supply_percent": 99.9999,
  "our_share": {
@@ -12,52 +12,57 @@
   "at": "2026-12-12T09:06:01Z"
  },
  "nodes": {
-  "probed": 772,
-  "at": "2026-12-12T03:17:12Z",
+  "probed": 775,
+  "at": "2026-12-12T09:24:01Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "Canada, Montreal"
    },
    {
+    "address": "216.238.74.140:38280",
+    "height": 3680607,
+    "location": "Mexico, Mexico City"
+   },
+   {
     "address": "31.220.87.232:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "Singapore"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3680442,
+    "height": 3680607,
     "location": "Poland"
    }
   ]
@@ -66,13 +71,13 @@
   "date": "2026-12-09T04:12:23Z",
   "repo": "bcn-p2p",
   "url": "https://github.com/bytecoinBCN-community/bcn-p2p/commit/c0e38f9ad23a4767229c77d64422cd04fb2915b0",
-  "at": "2026-12-12T09:15:44Z"
+  "at": "2026-12-12T09:22:55Z"
  },
  "chain_size_bytes": 41747718144,
  "price": {
   "usd": 2.698e-05,
   "source": "CoinGecko",
-  "at": "2026-12-12T09:00:34Z",
+  "at": "2026-12-12T09:22:51Z",
   "market_cap_usd": 4966849.56,
   "volume_24h_usd": 5.19,
   "quoted": "2026-12-12T03:15:16Z"
