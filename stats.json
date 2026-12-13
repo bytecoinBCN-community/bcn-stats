@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2026-12-13T10:00:57Z",
- "height": 3681316,
- "difficulty": 5599702,
- "hashrate_khs": 47,
+ "updated": "2026-12-13T10:15:57Z",
+ "height": 3681324,
+ "difficulty": 5545394,
+ "hashrate_khs": 46,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 115,
@@ -12,57 +12,57 @@
   "at": "2026-12-12T16:05:41Z"
  },
  "nodes": {
-  "probed": 779,
-  "at": "2026-12-13T04:01:13Z",
+  "probed": 778,
+  "at": "2026-12-13T10:17:05Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "Canada, Montreal"
    },
    {
     "address": "216.238.74.140:38280",
-    "height": 3681159,
+    "height": 3681324,
     "location": "Mexico, Mexico City"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "Singapore"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3681159,
+    "height": 3681324,
     "location": "Poland"
    }
   ]
@@ -77,7 +77,7 @@
  "price": {
   "usd": 2.989e-05,
   "source": "CoinGecko",
-  "at": "2026-12-13T09:15:53Z",
+  "at": "2026-12-13T10:15:57Z",
   "market_cap_usd": 5501134.07,
   "volume_24h_usd": 10.97,
   "quoted": "2026-12-13T06:09:03Z"
