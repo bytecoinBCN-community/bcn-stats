@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-19T14:15:44Z",
- "height": 3685724,
- "difficulty": 5879065,
+ "updated": "2026-12-19T14:30:04Z",
+ "height": 3685731,
+ "difficulty": 5823858,
  "hashrate_khs": 49,
  "supply_percent": 99.9999,
  "our_share": {
@@ -12,62 +12,62 @@
   "at": "2026-12-18T19:05:52Z"
  },
  "nodes": {
-  "probed": 645,
-  "at": "2026-12-19T08:17:00Z",
+  "probed": 791,
+  "at": "2026-12-19T14:31:15Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "Canada, Montreal"
    },
    {
     "address": "216.238.74.140:38280",
-    "height": 3685572,
+    "height": 3685731,
     "location": "Mexico, Mexico City"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "Singapore"
    },
    {
     "address": "68.168.222.220:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "USA, New Jersey"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3685572,
+    "height": 3685731,
     "location": "Poland"
    }
   ]
@@ -82,9 +82,9 @@
  "price": {
   "usd": 2.798e-05,
   "source": "CoinGecko",
-  "at": "2026-12-19T13:16:04Z",
-  "market_cap_usd": 5150876.08,
+  "at": "2026-12-19T14:30:07Z",
+  "market_cap_usd": 5150877.96,
   "volume_24h_usd": 8.4,
-  "quoted": "2026-12-19T13:15:51Z"
+  "quoted": "2026-12-19T14:30:01Z"
  }
 }
