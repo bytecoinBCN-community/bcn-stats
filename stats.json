@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2026-12-23T16:00:13Z",
- "height": 3688912,
- "difficulty": 8578516,
- "hashrate_khs": 71,
+ "updated": "2026-12-23T16:15:17Z",
+ "height": 3688929,
+ "difficulty": 8997468,
+ "hashrate_khs": 75,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 0,
