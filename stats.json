@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated": "2026-12-26T02:15:02Z",
- "height": 3690645,
- "difficulty": 18679532,
+ "updated": "2026-12-26T02:30:30Z",
+ "height": 3690654,
+ "difficulty": 18692670,
  "hashrate_khs": 156,
  "supply_percent": 99.9999,
  "our_share": {
@@ -82,7 +82,7 @@
  "price": {
   "usd": 2.509e-05,
   "source": "CoinGecko",
-  "at": "2026-12-26T01:16:04Z",
+  "at": "2026-12-26T02:30:30Z",
   "market_cap_usd": 4617704.56,
   "volume_24h_usd": 0.0,
   "change_24h_percent": -0.01,
