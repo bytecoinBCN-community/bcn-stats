@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "updated": "2026-12-28T01:00:44Z",
- "height": 3692105,
- "difficulty": 22534194,
+ "updated": "2026-12-28T01:15:40Z",
+ "height": 3692108,
+ "difficulty": 22575205,
  "hashrate_khs": 188,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 0,
   "window": 720,
   "percent": 0.0,
-  "at": "2026-12-28T00:05:18Z"
+  "at": "2026-12-28T01:06:01Z"
  },
  "nodes": {
   "probed": 665,
