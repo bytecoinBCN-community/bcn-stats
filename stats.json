@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2026-12-29T23:30:58Z",
- "height": 3693500,
- "difficulty": 22670475,
- "hashrate_khs": 189,
+ "updated": "2026-12-29T23:45:58Z",
+ "height": 3693507,
+ "difficulty": 22750243,
+ "hashrate_khs": 190,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 0,
@@ -76,7 +76,7 @@
   "date": "2026-12-28T19:53:01Z",
   "repo": "bcn-pay",
   "url": "https://github.com/bytecoinBCN-community/bcn-pay/commit/65537a8ae1fd26863e7eea1bac0bf84625825f2c",
-  "at": "2026-12-29T22:45:34Z"
+  "at": "2026-12-29T23:46:02Z"
  },
  "chain_size_bytes": 41747812352,
  "price": {
