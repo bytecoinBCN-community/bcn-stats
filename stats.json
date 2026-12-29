@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2026-12-29T12:00:44Z",
- "height": 3693158,
- "difficulty": 24021486,
- "hashrate_khs": 200,
+ "updated": "2026-12-29T12:15:40Z",
+ "height": 3693165,
+ "difficulty": 24139373,
+ "hashrate_khs": 201,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 0,
@@ -12,62 +12,62 @@
   "at": "2026-12-29T08:05:53Z"
  },
  "nodes": {
-  "probed": 666,
-  "at": "2026-12-29T06:01:31Z",
+  "probed": 662,
+  "at": "2026-12-29T12:16:41Z",
   "full": [
    {
     "address": "149.28.44.51:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "USA, New Jersey"
    },
    {
     "address": "195.154.106.27:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "France, Paris"
    },
    {
     "address": "198.27.69.208:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "Canada, Montreal"
    },
    {
     "address": "216.238.74.140:38280",
-    "height": 3692992,
+    "height": 3693165,
     "location": "Mexico, Mexico City"
    },
    {
     "address": "31.220.87.232:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "France, Lauterbourg"
    },
    {
     "address": "45.77.142.241:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "Germany, Frankfurt"
    },
    {
     "address": "54.39.84.66:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "Canada, Beauharnois"
    },
    {
     "address": "64.31.61.150:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "USA, Los Angeles"
    },
    {
     "address": "66.42.62.115:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "Singapore"
    },
    {
     "address": "68.168.222.220:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "USA, New Jersey"
    },
    {
     "address": "78.27.242.81:8080",
-    "height": 3692992,
+    "height": 3693165,
     "location": "Poland"
    }
   ]
@@ -76,13 +76,13 @@
   "date": "2026-12-28T19:53:01Z",
   "repo": "bcn-pay",
   "url": "https://github.com/bytecoinBCN-community/bcn-pay/commit/65537a8ae1fd26863e7eea1bac0bf84625825f2c",
-  "at": "2026-12-29T11:00:49Z"
+  "at": "2026-12-29T12:15:44Z"
  },
  "chain_size_bytes": 41747812352,
  "price": {
   "usd": 3.294e-05,
   "source": "CoinGecko",
-  "at": "2026-12-29T11:00:45Z",
+  "at": "2026-12-29T12:15:40Z",
   "market_cap_usd": 6063435.53,
   "volume_24h_usd": 12.52,
   "quoted": "2026-12-29T01:13:15Z"
