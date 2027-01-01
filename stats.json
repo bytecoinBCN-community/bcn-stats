@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2027-01-01T16:15:04Z",
- "height": 3695285,
- "difficulty": 21655214,
- "hashrate_khs": 180,
+ "updated": "2027-01-01T16:30:38Z",
+ "height": 3695290,
+ "difficulty": 21488373,
+ "hashrate_khs": 179,
  "supply_percent": 99.9999,
  "our_share": {
   "blocks": 5,
@@ -82,9 +82,9 @@
  "price": {
   "usd": 3.294e-05,
   "source": "CoinGecko",
-  "at": "2027-01-01T15:30:27Z",
-  "market_cap_usd": 6063033.3,
+  "at": "2027-01-01T16:30:38Z",
+  "market_cap_usd": 6063311.54,
   "volume_24h_usd": 8.27,
-  "quoted": "2027-01-01T15:30:24Z"
+  "quoted": "2027-01-01T16:16:23Z"
  }
 }
